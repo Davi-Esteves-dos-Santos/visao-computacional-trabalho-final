@@ -1,0 +1,2 @@
+results/trained_models/*.pth filter=lfs diff=lfs merge=lfs -text
+results/trained_models/FairVegNet/*.pth filter=lfs diff=lfs merge=lfs -text

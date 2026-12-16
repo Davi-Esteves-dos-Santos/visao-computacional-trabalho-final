@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Model weights: only the 16 used in the paper are kept (tracked with Git LFS)
+results/trained_models/*/
+!results/trained_models/FairVegNet/
+results/trained_models/**/CapsNet*.pth
+results/trained_models/**/CBAM*.pth
