@@ -1,0 +1,20 @@
+,Bell Pepper - Damaged,Bell Pepper - Dried,Bell Pepper - Old,Bell Pepper - Ripe,Bell Pepper - Unripe,Chile Pepper - Damaged,Chile Pepper - Dried,Chile Pepper - Old,Chile Pepper - Ripe,Chile Pepper - Unripe,New Mexico Green Chile - Damaged,New Mexico Green Chile - Dried,New Mexico Green Chile - Old,New Mexico Green Chile - Ripe,New Mexico Green Chile - Unripe,Tomato - Damaged,Tomato - Old,Tomato - Ripe,Tomato - Unripe
+Bell Pepper - Damaged,5,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bell Pepper - Dried,0,57,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bell Pepper - Old,4,0,53,13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bell Pepper - Ripe,0,0,0,90,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Bell Pepper - Unripe,0,0,0,2,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Chile Pepper - Damaged,0,0,0,0,0,23,1,0,0,0,0,0,0,0,0,0,0,0,0
+Chile Pepper - Dried,0,0,0,0,0,0,119,0,0,0,0,0,0,0,0,0,0,0,0
+Chile Pepper - Old,0,0,0,0,0,0,3,30,0,7,0,0,0,0,0,0,0,0,0
+Chile Pepper - Ripe,0,0,0,0,0,0,3,0,32,2,0,0,0,0,0,0,0,0,0
+Chile Pepper - Unripe,0,0,0,0,0,0,0,0,0,38,0,0,0,0,0,0,0,0,0
+New Mexico Green Chile - Damaged,0,0,0,0,0,0,0,0,0,0,27,0,1,0,0,0,0,0,0
+New Mexico Green Chile - Dried,0,0,0,0,0,0,4,0,0,0,0,96,0,0,0,0,0,0,0
+New Mexico Green Chile - Old,0,0,0,0,0,0,0,0,0,0,0,17,31,4,0,0,0,0,0
+New Mexico Green Chile - Ripe,0,0,0,0,0,0,0,0,0,0,0,4,10,24,2,0,0,0,0
+New Mexico Green Chile - Unripe,0,0,0,2,0,0,0,0,0,0,0,0,0,5,38,0,0,0,0
+Tomato - Damaged,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,2,0,0
+Tomato - Old,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,235,7,0
+Tomato - Ripe,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,17,174,0
+Tomato - Unripe,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,27

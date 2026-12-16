@@ -1,0 +1,2 @@
+model,accuracy,f1_weighted,f1_macro,invalid_predictions,invalid_prediction_rate
+ResNet-152,0.926829268292683,0.9272066781328574,0.8785584870037928,0,0.0

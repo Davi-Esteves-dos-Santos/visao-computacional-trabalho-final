@@ -1,0 +1,2 @@
+model,accuracy,f1_weighted,f1_macro,invalid_predictions,invalid_prediction_rate
+ViT-Base,0.9829268292682927,0.9830363679961291,0.9636830800898429,0,0.0

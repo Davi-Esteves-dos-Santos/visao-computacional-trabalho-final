@@ -1,0 +1,5 @@
+class,precision,recall
+Bell Pepper,1.0,1.0
+Chile Pepper,1.0,0.9961240310077519
+New Mexico Green Chile,0.9962406015037594,1.0
+Tomato,1.0,1.0

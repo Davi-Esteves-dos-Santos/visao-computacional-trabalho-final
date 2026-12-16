@@ -1,0 +1,2 @@
+model,task,best_epoch,loss,accuracy,f1_weighted,f1_macro
+PlantCareNet,quality,23,0.29294047568871723,0.9065040650406504,0.9057890948248809,0.9116707870788314

@@ -1,0 +1,2 @@
+model,best_epoch,loss,accuracy,f1_macro
+ViT-Base,82,1.529053769734949,0.7463312368972747,0.630698061035919

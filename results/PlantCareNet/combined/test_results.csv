@@ -1,0 +1,2 @@
+model,accuracy,f1_weighted,f1_macro,invalid_predictions,invalid_prediction_rate
+PlantCareNet,0.9024390243902439,0.9020120689763703,0.8650159839261636,4,0.0032520325203252032

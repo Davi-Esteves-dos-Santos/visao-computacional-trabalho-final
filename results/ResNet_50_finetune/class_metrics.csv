@@ -1,0 +1,20 @@
+class,precision,recall
+Bell Pepper - Damaged,0.6,1.0
+Bell Pepper - Dried,1.0,1.0
+Bell Pepper - Old,1.0,0.8857142857142857
+Bell Pepper - Ripe,0.9574468085106383,1.0
+Bell Pepper - Unripe,1.0,1.0
+Chile Pepper - Damaged,1.0,1.0
+Chile Pepper - Dried,0.9914529914529915,0.9747899159663865
+Chile Pepper - Old,0.9743589743589743,0.95
+Chile Pepper - Ripe,1.0,1.0
+Chile Pepper - Unripe,1.0,1.0
+New Mexico Green Chile - Damaged,1.0,1.0
+New Mexico Green Chile - Dried,0.9797979797979798,0.97
+New Mexico Green Chile - Old,0.9285714285714286,1.0
+New Mexico Green Chile - Ripe,1.0,1.0
+New Mexico Green Chile - Unripe,1.0,1.0
+Tomato - Damaged,0.8,0.8
+Tomato - Old,0.9759036144578314,0.9838056680161943
+Tomato - Ripe,0.9841269841269841,0.9738219895287958
+Tomato - Unripe,1.0,1.0

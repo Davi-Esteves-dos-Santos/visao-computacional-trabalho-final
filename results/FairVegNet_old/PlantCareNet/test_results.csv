@@ -1,0 +1,2 @@
+model,best_epoch,loss,accuracy,f1_macro
+PlantCareNet,92,2.4166578904554448,0.6064862571978293,0.48825333775787455

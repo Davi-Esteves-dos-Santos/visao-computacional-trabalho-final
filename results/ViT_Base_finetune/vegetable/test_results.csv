@@ -1,0 +1,2 @@
+model,task,best_epoch,loss,accuracy,f1_weighted,f1_macro
+ViT-Base,vegetable,8,0.002552239408851904,0.9991869918699187,0.9991870097060197,0.9990438512137423

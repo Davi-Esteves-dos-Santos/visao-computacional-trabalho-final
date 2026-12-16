@@ -1,0 +1,2 @@
+model,task,best_epoch,loss,accuracy,f1_weighted,f1_macro
+DenseNet-121,vegetable,75,0.00454749943824803,0.9991869918699187,0.9991869680860156,0.9990437533139525

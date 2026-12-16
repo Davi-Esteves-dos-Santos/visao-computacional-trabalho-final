@@ -1,0 +1,6 @@
+,Damaged,Dried,Old,Ripe,Unripe
+Damaged,62,0,1,0,0
+Dried,0,276,2,0,0
+Old,2,0,394,12,1
+Ripe,0,0,11,343,4
+Unripe,0,0,0,1,121

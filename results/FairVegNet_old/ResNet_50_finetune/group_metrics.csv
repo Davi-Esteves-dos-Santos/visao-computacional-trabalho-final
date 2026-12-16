@@ -1,0 +1,54 @@
+group_id,accuracy
+1. Bell Pepper\Damaged\group_0001,0.0
+1. Bell Pepper\Dried\group_0009,1.0
+1. Bell Pepper\Dried\group_0010,1.0
+1. Bell Pepper\Old\group_0006,0.0
+1. Bell Pepper\Old\group_0012,1.0
+1. Bell Pepper\Old\group_0013,0.9795918367346939
+1. Bell Pepper\Ripe\group_0001,1.0
+1. Bell Pepper\Ripe\group_0005,0.48
+1. Bell Pepper\Ripe\group_0007,0.75
+1. Bell Pepper\Ripe\group_0011,1.0
+1. Bell Pepper\Unripe\group_0001,0.0
+2. Chile Pepper\Damaged\group_0002,1.0
+2. Chile Pepper\Damaged\group_0004,1.0
+2. Chile Pepper\Dried\group_0000,1.0
+2. Chile Pepper\Dried\group_0007,1.0
+2. Chile Pepper\Dried\group_0011,0.5
+2. Chile Pepper\Dried\group_0012,1.0
+2. Chile Pepper\Old\group_0005,1.0
+2. Chile Pepper\Old\group_0007,1.0
+2. Chile Pepper\Ripe\group_0000,0.8947368421052632
+2. Chile Pepper\Ripe\group_0003,0.6410256410256411
+2. Chile Pepper\Unripe\group_0002,1.0
+2. Chile Pepper\Unripe\group_0007,1.0
+3. New Mexico Green Chile\Damaged\group_0000,1.0
+3. New Mexico Green Chile\Damaged\group_0006,1.0
+3. New Mexico Green Chile\Dried\group_0000,0.7894736842105263
+3. New Mexico Green Chile\Dried\group_0001,1.0
+3. New Mexico Green Chile\Dried\group_0003,0.49019607843137253
+3. New Mexico Green Chile\Dried\group_0014,1.0
+3. New Mexico Green Chile\Old\group_0002,0.7368421052631579
+3. New Mexico Green Chile\Old\group_0005,1.0
+3. New Mexico Green Chile\Ripe\group_0007,0.8125
+3. New Mexico Green Chile\Ripe\group_0008,0.05555555555555555
+3. New Mexico Green Chile\Unripe\group_0001,1.0
+3. New Mexico Green Chile\Unripe\group_0006,1.0
+3. New Mexico Green Chile\Unripe\group_0010,0.4666666666666667
+4. Tomato\Damaged\group_0001,0.0
+4. Tomato\Old\group_0001,1.0
+4. Tomato\Old\group_0003,0.9230769230769231
+4. Tomato\Old\group_0009,1.0
+4. Tomato\Old\group_0018,1.0
+4. Tomato\Old\group_0024,1.0
+4. Tomato\Old\group_0027,1.0
+4. Tomato\Old\group_0033,1.0
+4. Tomato\Old\group_0042,1.0
+4. Tomato\Ripe\group_0005,1.0
+4. Tomato\Ripe\group_0010,0.9433962264150944
+4. Tomato\Ripe\group_0015,0.9545454545454546
+4. Tomato\Ripe\group_0021,0.25
+4. Tomato\Ripe\group_0029,0.022727272727272728
+4. Tomato\Ripe\group_0032,0.4
+4. Tomato\Unripe\group_0004,1.0
+4. Tomato\Unripe\group_0005,1.0
